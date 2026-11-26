@@ -1,0 +1,15 @@
+{
+  "name": "票务收单联调端",
+  "operations": [
+    "pay",
+    "refund"
+  ],
+  "identity_fields": [
+    "requestId",
+    "paymentId",
+    "orderId",
+    "itemIds",
+    "amountMinor"
+  ],
+  "facts": "pay 回执携带 paymentId、amountMinor、paidAt；refund 引用原 paymentId 及具体 itemIds，状态 pending/refunded/failed，refunded 包含实际 refundedMinor 和 refundedAt。受理不代表实际退款。"
+}

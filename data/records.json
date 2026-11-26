@@ -1,0 +1,102 @@
+{
+  "synthetic": true,
+  "records": [
+    {
+      "recordId": "synthetic-01",
+      "kind": "purchase",
+      "payload": {
+        "orderId": "order-a",
+        "buyerId": "buyer-a",
+        "personId": "person-a",
+        "offerId": "bundle-a",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "recordId": "synthetic-02",
+      "kind": "payment",
+      "payload": {
+        "requestId": "pay-1",
+        "paymentId": "payment-a",
+        "orderId": "order-a",
+        "amountMinor": 6000,
+        "paidAt": "2026-11-26T08:00:00+08:00"
+      }
+    },
+    {
+      "recordId": "synthetic-03",
+      "kind": "admission",
+      "payload": {
+        "personId": "person-a",
+        "venue": "gate",
+        "ticketItemId": "item-gate",
+        "at": "2026-12-02T09:00:00+08:00"
+      }
+    },
+    {
+      "recordId": "synthetic-04",
+      "kind": "eligibilityConfirmed",
+      "payload": {
+        "personId": "person-a",
+        "activity": "theme-a",
+        "reviewer": "reviewer-a",
+        "revision": 1
+      }
+    },
+    {
+      "recordId": "synthetic-05",
+      "kind": "replace",
+      "payload": {
+        "orderId": "order-a",
+        "itemIds": [
+          "item-clock",
+          "item-special"
+        ],
+        "activity": "theme-a"
+      }
+    },
+    {
+      "recordId": "synthetic-06",
+      "kind": "refundAccepted",
+      "payload": {
+        "requestId": "refund-1",
+        "paymentId": "payment-a",
+        "itemIds": [
+          "item-clock"
+        ],
+        "amountMinor": 800,
+        "status": "pending"
+      }
+    },
+    {
+      "recordId": "synthetic-07",
+      "kind": "admission",
+      "payload": {
+        "personId": "person-a",
+        "venue": "clock",
+        "at": "2026-12-02T10:00:00+08:00"
+      }
+    },
+    {
+      "recordId": "synthetic-08",
+      "kind": "eligibilityCorrected",
+      "payload": {
+        "personId": "person-a",
+        "activity": "theme-a",
+        "reviewer": "reviewer-a",
+        "revision": 2,
+        "eligible": false
+      }
+    },
+    {
+      "recordId": "synthetic-09",
+      "kind": "refundResult",
+      "payload": {
+        "requestId": "refund-1",
+        "paymentId": "payment-a",
+        "status": "refunded",
+        "refundedMinor": 800
+      }
+    }
+  ]
+}

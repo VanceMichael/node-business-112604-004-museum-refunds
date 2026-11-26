@@ -1,0 +1,77 @@
+{
+  "synthetic": true,
+  "venues": [
+    {
+      "id": "gate",
+      "capacity": 4
+    },
+    {
+      "id": "clock",
+      "capacity": 2,
+      "requires": "gate"
+    },
+    {
+      "id": "treasure",
+      "capacity": 2,
+      "requires": "gate"
+    },
+    {
+      "id": "special",
+      "capacity": 2,
+      "requires": "gate"
+    }
+  ],
+  "activity": {
+    "id": "theme-a",
+    "date": "2026-12-02",
+    "freeVenues": [
+      "gate",
+      "clock",
+      "treasure"
+    ]
+  },
+  "offers": [
+    {
+      "id": "bundle-a",
+      "items": [
+        {
+          "venue": "gate",
+          "amountMinor": 4000
+        },
+        {
+          "venue": "clock",
+          "amountMinor": 800
+        },
+        {
+          "venue": "special",
+          "amountMinor": 1200
+        }
+      ],
+      "totalMinor": 6000
+    }
+  ],
+  "people": [
+    {
+      "id": "person-a",
+      "document": "synthetic-a"
+    },
+    {
+      "id": "person-b",
+      "document": "synthetic-b"
+    }
+  ],
+  "actors": [
+    {
+      "id": "buyer-a",
+      "role": "buyer"
+    },
+    {
+      "id": "reviewer-a",
+      "role": "eligibility"
+    },
+    {
+      "id": "scanner-a",
+      "role": "gate"
+    }
+  ]
+}
