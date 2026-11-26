@@ -11,6 +11,5 @@ assert.equal(new Set(records.records.map(r => r.recordId)).size, records.records
 for (const record of records.records) { assert.equal(typeof record.kind, 'string'); assert.equal(typeof record.payload, 'object'); }
 assert.ok(peer.operations.length > 0, '联调操作不可为空');
 assert.equal(new Set(peer.operations).size, peer.operations.length, '联调操作不可重复');
-for (const d of catalog.devices) assert.ok(catalog.venues.some(v => v.id === d.venue), '设备场馆需存在');
-for (const v of catalog.venues.filter(v => v.requires)) assert.ok(catalog.venues.some(p => p.id === v.requires));
+for (const offer of catalog.offers) { assert.equal(offer.items.reduce((a,b)=>a+b.amountMinor,0),offer.totalMinor); for (const item of offer.items) assert.ok(catalog.venues.some(v=>v.id===item.venue)); }
 console.log('合成资料格式及领域引用核查通过');
