@@ -3,22 +3,38 @@
   "venues": [
     {
       "id": "gate",
-      "capacity": 4
+      "capacity": 4,
+      "slots": [
+        "morning",
+        "afternoon"
+      ]
     },
     {
       "id": "clock",
       "capacity": 2,
-      "requires": "gate"
+      "requires": "gate",
+      "slots": [
+        "morning",
+        "afternoon"
+      ]
     },
     {
       "id": "treasure",
       "capacity": 2,
-      "requires": "gate"
+      "requires": "gate",
+      "slots": [
+        "morning",
+        "afternoon"
+      ]
     },
     {
       "id": "special",
       "capacity": 2,
-      "requires": "gate"
+      "requires": "gate",
+      "slots": [
+        "morning",
+        "afternoon"
+      ]
     }
   ],
   "activity": {
@@ -48,22 +64,102 @@
         }
       ],
       "totalMinor": 6000
+    },
+    {
+      "id": "gate-only",
+      "items": [
+        {
+          "venue": "gate",
+          "amountMinor": 4000
+        }
+      ],
+      "totalMinor": 4000
+    },
+    {
+      "id": "clock-only",
+      "items": [
+        {
+          "venue": "clock",
+          "amountMinor": 800
+        }
+      ],
+      "totalMinor": 800
+    },
+    {
+      "id": "treasure-only",
+      "items": [
+        {
+          "venue": "treasure",
+          "amountMinor": 800
+        }
+      ],
+      "totalMinor": 800
+    },
+    {
+      "id": "special-only",
+      "items": [
+        {
+          "venue": "special",
+          "amountMinor": 1200
+        }
+      ],
+      "totalMinor": 1200
+    },
+    {
+      "id": "bundle-b",
+      "items": [
+        {
+          "venue": "gate",
+          "amountMinor": 4000
+        },
+        {
+          "venue": "clock",
+          "amountMinor": 800
+        },
+        {
+          "venue": "treasure",
+          "amountMinor": 800
+        },
+        {
+          "venue": "special",
+          "amountMinor": 1200
+        }
+      ],
+      "totalMinor": 6800
     }
   ],
   "people": [
     {
       "id": "person-a",
-      "document": "synthetic-a"
+      "document": "synthetic-a",
+      "identityGroup": "identity-person-a"
     },
     {
       "id": "person-b",
-      "document": "synthetic-b"
+      "document": "synthetic-b",
+      "identityGroup": "identity-person-b"
+    },
+    {
+      "id": "person-a-alias",
+      "document": "synthetic-a-corrected",
+      "identityGroup": "identity-person-a"
+    },
+    {
+      "id": "person-c",
+      "document": "synthetic-c",
+      "identityGroup": "identity-person-c"
+    },
+    {
+      "id": "person-d",
+      "document": "synthetic-d",
+      "identityGroup": "identity-person-d"
     }
   ],
   "actors": [
     {
       "id": "buyer-a",
-      "role": "buyer"
+      "role": "buyer",
+      "personId": "person-a"
     },
     {
       "id": "reviewer-a",
@@ -72,6 +168,37 @@
     {
       "id": "scanner-a",
       "role": "gate"
+    },
+    {
+      "id": "ops-a",
+      "role": "operations"
+    },
+    {
+      "id": "visitor-a",
+      "role": "visitor",
+      "personId": "person-a"
+    },
+    {
+      "id": "visitor-b",
+      "role": "visitor",
+      "personId": "person-b"
+    },
+    {
+      "id": "acquirer-a",
+      "role": "acquirer"
+    },
+    {
+      "id": "finance-a",
+      "role": "finance"
+    },
+    {
+      "id": "acquirer-b",
+      "role": "acquirer"
+    },
+    {
+      "id": "buyer-b",
+      "role": "buyer",
+      "personId": "person-b"
     }
   ]
 }
